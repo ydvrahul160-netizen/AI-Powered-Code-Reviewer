@@ -19,7 +19,6 @@ import PromptLibrary from "../pages/PromptLibrary";
 const Navbar = () => {
   const [open, setOpen] = useState(false);
   const { theme, toggleTheme } = useContext(ThemeContext);
-  console.log(theme);
 
   return (
     <nav
