@@ -48,17 +48,17 @@ app.listen(PORT, () => {
 });
 
 
-console.log("Dist Path:", distPath);
-console.log("Dist Exists:", fs.existsSync(distPath));
-console.log("Assets Exists:", fs.existsSync(path.join(distPath, "assets")));
+// console.log("Dist Path:", distPath);
+// console.log("Dist Exists:", fs.existsSync(distPath));
+// console.log("Assets Exists:", fs.existsSync(path.join(distPath, "assets")));
 
 
-console.log(process.env.GOOGLE_GEMINI_KEY);
+// console.log(process.env.GOOGLE_GEMINI_KEY);
 
 
 const dotenv = require("dotenv");
 
 const result = dotenv.config();
 
-console.log("Dotenv Result:", result);
-console.log("Gemini Key:", process.env.GOOGLE_GEMINI_KEY);
+// console.log("Dotenv Result:", result);
+// console.log("Gemini Key:", process.env.GOOGLE_GEMINI_KEY);
