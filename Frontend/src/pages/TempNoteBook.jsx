@@ -53,18 +53,18 @@ const NoteBook = () => {
             <div className="flex gap-3">
               <button
                 onClick={() => navigator.clipboard.writeText(note)}
-                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-600 transition"
+                className="flex items-center gap-2 px-2 py-1 rounded-lg bg-cyan-500 hover:bg-cyan-600 transition"
               >
                 <FaRegCopy />
-                Copy
+                
               </button>
 
               <button
                 onClick={() => setNote("")}
-                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-red-500 hover:bg-red-600 transition"
+                className="flex items-center gap-2 px-2 py-1 rounded-lg bg-red-500 hover:bg-red-600 transition"
               >
                 <FaTrash />
-                Clear
+                
               </button>
             </div>
           </div>

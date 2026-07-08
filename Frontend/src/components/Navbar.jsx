@@ -73,7 +73,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Icon */}
-        <div className="lg:hidden">
+        <div className="lg:hidden md:hidden">
           <button
             onClick={toggleTheme}
             className="text-2xl text-black dark:text-white transition-colors duration-300"
@@ -101,10 +101,10 @@ const Navbar = () => {
               <Link to="/TempNoteBook">Notebook</Link>
             </li>
             <li>
-              <Link to="/TempNoteBook">Features</Link>
+              <Link to="/Features">Features</Link>
             </li>
             <li>
-              <Link to="/TempNoteBook">HowItWork</Link>
+              <Link to="/HowItWork">HowItWork</Link>
             </li>
             <li>
               <Link to="/PromptLibrary">PromptLibrary</Link>
