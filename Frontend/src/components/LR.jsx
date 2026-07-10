@@ -36,7 +36,7 @@ const { theme, toggleTheme } = useContext(ThemeContext);
 async function reviewCode() {
   try {
     const response = await axios.post(
-      "http://localhost:3000/ai/get-review",
+      "https://ai-powered-code-reviewer-bo9j.onrender.com/ai/get-review",
       { code }
     );
 
